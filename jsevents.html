@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Events</title>
+</head>
+<body>
+
+    <button onclick="alert('Button Clicked!')">
+        Click Me
+    </button>
+
+    <p onmouseover="this.style.color='red'"
+       onmouseout="this.style.color='black'">
+        Move mouse over this text.
+    </p>
+
+    <form onsubmit="alert('Form Submitted!'); return false;">
+        <input type="text" required>
+        <input type="submit" value="Submit">
+    </form>
+
+</body>
+</html>

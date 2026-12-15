@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Dialog Boxes</title>
+</head>
+<body>
+
+<script>
+    alert("Welcome!");
+
+    let name = prompt("Enter your name:");
+
+    document.write("Hello " + name + "<br>");
+
+    let choice = confirm("Do you want to continue?");
+
+    if (choice) {
+        document.write("You selected Yes.");
+    } else {
+        document.write("You selected No.");
+    }
+</script>
+
+</body>
+</html>
